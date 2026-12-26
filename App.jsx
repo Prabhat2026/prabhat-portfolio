@@ -99,7 +99,7 @@ function App() {
           <motion.div className="hero-art" initial={{opacity:0,scale:.94}} animate={{opacity:1,scale:1}} transition={{delay:.3,duration:.8}}>
             <div className="art-orbit orbit-one"/><div className="art-orbit orbit-two"/>
             <div className="art-card portrait-card">
-              <img className="hero-portrait" src="/images/prabhat.jpg" alt="Prabhat Maurya" />
+              <img className="hero-portrait" src="/prabhat.jpg" alt="Prabhat Maurya" />
               <div className="portrait-shade" />
               <div className="art-top"><span>DEVELOPER / 2026</span><span className="art-live">● ONLINE</span></div>
               <div className="art-bottom"><span>PRABHAT MAURYA<br/>BUILDING WITH CURIOSITY.</span><Code2 size={25}/></div>
