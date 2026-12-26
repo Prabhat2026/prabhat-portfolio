@@ -110,7 +110,23 @@ function App() {
 
   return (
     <div className="site-shell" id="top">
-      <div className="ambient ambient-one"/><div className="ambient ambient-two"/><div className="grain"/>
+      <div className="ambient ambient-one"/><div className="ambient ambient-two"/>
+      <div className="space-scene" aria-hidden="true">
+        <div className="space-grid"/>
+        <div className="space-orb">
+          <span className="orb-core"/>
+          <span className="orb-ring orb-ring-a"/>
+          <span className="orb-ring orb-ring-b"/>
+          <span className="orb-ring orb-ring-c"/>
+        </div>
+        <div className="space-cube">
+          <i className="cube-face cube-front"/><i className="cube-face cube-back"/>
+          <i className="cube-face cube-right"/><i className="cube-face cube-left"/>
+          <i className="cube-face cube-top"/><i className="cube-face cube-bottom"/>
+        </div>
+        <div className="space-dots"><i/><i/><i/><i/><i/><i/><i/><i/><i/><i/><i/><i/></div>
+      </div>
+      <div className="grain"/>
       <header className="nav wrap">
         <a className="brand" href="#top" aria-label="Prabhat Maurya home"><span className="brand-mark">P.</span><span>PRABHAT MAURYA</span></a>
         <nav className={menuOpen ? 'nav-links open' : 'nav-links'}>
